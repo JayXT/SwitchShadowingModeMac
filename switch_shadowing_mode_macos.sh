@@ -1,5 +1,4 @@
 #!/bin/sh
-# Requires sox:  brew install sox
 
 PIDFILE="/tmp/shadowing_mode.pid"
 
