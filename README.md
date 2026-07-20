@@ -5,6 +5,8 @@
 A simple macOS shell script to redirect in real-time microphone input to headphones and thus hear both your voice and system audio at the same time. This is especially useful for monitoring your continuous shadowing of a language parent during pronunciation training on [Refold Stage 3B](https://t.me/RefoldUA/184) or later.
 
 ### Dependencies
+- macOS Monterey 12.3+
+- Apple Silicon
 - sox (brew install sox)
 
 ### Preparation
@@ -26,6 +28,8 @@ A simple macOS shell script to redirect in real-time microphone input to headpho
 Простий скрипт оболонки для macOS, що дозволяє перенаправляти в режимі реального часу сигнал з мікрофона на навушники і таким чином чути водночас ваш голос та системне аудіо. Це особливо корисно для моніторингу вашого безперервного наслідування мови батька впродовж тренування вимови на [Refold Стадії 3Б](https://telegra.ph/S3B3-Trenuvannya-vimovi-10-16) чи пізніше.
 
 ### Залежності
+- macOS Monterey 12.3+
+- Apple Silicon
 - sox (brew install sox)
 
 ### Підготовка
