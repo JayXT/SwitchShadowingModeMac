@@ -11,17 +11,17 @@ A simple macOS shell script to redirect in real-time microphone input to headpho
 
 ### Preparation
 1. Copy the switch_shadowing_mode_macos.sh script contents.
-2. Open Shortcuts, create a new shortcut, add the Run Shell Script action, and past the script respectively. Set "Shell" to /bin/sh.
-3. Click the shortcut's info panel (ⓘ) and under Details, click Add Keyboard Shortcut, then press your desired combo (e.g. ⌃⌥S).
-4. The Shortcuts' microphone access should be allowed after launching the created shortcut.
-5. If need be, feel free to rename the shortcut.
+2. Open Shortcuts, create a new shortcut, add the Run Shell Script action, set Shell to /bin/sh and paste the script contents.
+3. Rename the shortcut as you see fit.
+4. Launch the shorcut and on request provide it with microphone access.
 
 ### Usage
-1. When the shadowing mode needs to be activated, press the respective shortcut once.
-2. When the shadowing mode needs to be deactivated, press the shortcut once more.
+1. When the shadowing mode needs to be activated, run the respective shortcut once.
+2. When the shadowing mode needs to be deactivated, run the shortcut once more.
 
 ### Notes
 - It's important to avoid using the script with speakers as a default output device to avoid audio feedback. Earbuds or ideally headphones should be used.
+- Shortcuts app allows to set global keyboard shorcuts for each item, but when called this way macOS doesn't allow microphone recording for sox, so we recommend launching the shorcut from the app or via Spotlight search.
 
 ## UK
 
@@ -35,15 +35,14 @@ A simple macOS shell script to redirect in real-time microphone input to headpho
 ### Підготовка
 
 1. Скопіюйте вміст скрипта switch_shadowing_mode_macos.sh.
-2. Відкрийте «Команди» (Shortcuts), створіть нову команду, додайте дію «Запустити Shell-скрипт» (Run Shell Script) і вставте скрипт відповідно. Для параметра «Оболонка» (Shell) виберіть `/bin/sh`.
-3. Натисніть кнопку інформації про команду (ⓘ) і в розділі «Деталі» (Details) виберіть «Додати клавіатурне скорочення» (Add Keyboard Shortcut), після чого натисніть бажану комбінацію клавіш (наприклад, ⌃⌥S).
-4. Програмі «Команди» (Shortcuts) повинен бути дозволений доступ до мікрофону після запуску створеної команди.
-5. При потребі можете перейменувати відповідну команду.
-
+2. Відкрийте «Команди» (Shortcuts), створіть нову команду, додайте дію «Запустити Shell-скрипт» (Run Shell Script)? встановіть «Оболонку» (Shell) виберіть на `/bin/sh`і вставте скрипт відповідно.
+3. Перейменуйте відповідну команду, як вважаєте за потрібне.
+4. Запустіть команду і за запитом дайте їй доступ до мікрофону.
 
 ### Використання
-1. Щоб увімкнути режим наслідування мови, натисніть відповідну комбінацію клавіш один раз.
-2. Щоб вимкнути режим наслідування мови, натисніть цю комбінацію клавіш ще раз.
+1. Щоб увімкнути режим наслідування мови, запустіть створену команду один раз.
+2. Щоб вимкнути режим наслідування мови, натисніть створену команду ще раз.
 
 ### Примітки
 - Важливо не використовувати скрипт, якщо динаміки обрані як пристрій виводу за замовчуванням, щоб уникнути зворотного аудіо зв’язку. Слід використовувати навушники-вкладиші або, в ідеалі, накладні навушники.
+- Додаток «Команди» (Shortcuts) дозволяє встановлювати глобальні комбінації клавіш для кожного елемента, але при такому виклику macOS не надає дозвіл на запис мікрофона через sox, тому ми рекомендуємо запускати команду з програми або через пошук Spotlight.
