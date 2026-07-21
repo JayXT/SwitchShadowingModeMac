@@ -13,7 +13,7 @@ A simple macOS shell script to redirect in real-time microphone input to headpho
 1. Copy the switch_shadowing_mode_macos.sh script contents.
 2. Open Shortcuts, create a new shortcut, add the Run Shell Script action, set Shell to /bin/sh and paste the script contents.
 3. Rename the shortcut as you see fit.
-4. Launch the shorcut and on request provide it with microphone access.
+4. Launch the shortcut and provide it with microphone access when requested.
 
 ### Usage
 1. When the shadowing mode needs to be activated, run the respective shortcut once.
@@ -37,7 +37,7 @@ A simple macOS shell script to redirect in real-time microphone input to headpho
 1. Скопіюйте вміст скрипта switch_shadowing_mode_macos.sh.
 2. Відкрийте «Команди» (Shortcuts), створіть нову команду, додайте дію «Запустити Shell-скрипт» (Run Shell Script)? встановіть «Оболонку» (Shell) виберіть на `/bin/sh`і вставте скрипт відповідно.
 3. Перейменуйте відповідну команду, як вважаєте за потрібне.
-4. Запустіть команду і за запитом дайте їй доступ до мікрофону.
+4. Запустіть команду дайте їй доступ до мікрофону коли буде запропоновано.
 
 ### Використання
 1. Щоб увімкнути режим наслідування мови, запустіть створену команду один раз.
