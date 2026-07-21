@@ -10,10 +10,11 @@ A simple macOS shell script to redirect in real-time microphone input to headpho
 - sox (brew install sox)
 
 ### Preparation
-1. Copy the script to a certain directory, e.g. ~/.local/bin.
-2. Open Shortcuts, create a new shortcut, add the Run Shell Script action, and call the saved file. Set "Shell" to /bin/sh.
+1. Copy the switch_shadowing_mode_macos.sh script contents.
+2. Open Shortcuts, create a new shortcut, add the Run Shell Script action, and past the script respectively. Set "Shell" to /bin/sh.
 3. Click the shortcut's info panel (ⓘ) and under Details, click Add Keyboard Shortcut, then press your desired combo (e.g. ⌃⌥S).
-4. The Shortcuts' background process should be allowed.
+4. The Shortcuts' microphone access should be allowed after launching the created shortcut.
+5. If need be, feel free to rename the shortcut.
 
 ### Usage
 1. When the shadowing mode needs to be activated, press the respective shortcut once.
@@ -21,7 +22,6 @@ A simple macOS shell script to redirect in real-time microphone input to headpho
 
 ### Notes
 - It's important to avoid using the script with speakers as a default output device to avoid audio feedback. Earbuds or ideally headphones should be used.
-- The script is a PoC and hasn't been tested.
 
 ## UK
 
@@ -34,10 +34,11 @@ A simple macOS shell script to redirect in real-time microphone input to headpho
 
 ### Підготовка
 
-1. Скопіюйте скрипт до певного каталогу, наприклад `~/.local/bin`.
-2. Відкрийте «Команди» (Shortcuts), створіть нову команду, додайте дію «Запустити Shell-скрипт» (Run Shell Script) і вкажіть шлях до збереженого файла. Для параметра «Оболонка» (Shell) виберіть `/bin/sh`.
+1. Скопіюйте вміст скрипта switch_shadowing_mode_macos.sh.
+2. Відкрийте «Команди» (Shortcuts), створіть нову команду, додайте дію «Запустити Shell-скрипт» (Run Shell Script) і вставте скрипт відповідно. Для параметра «Оболонка» (Shell) виберіть `/bin/sh`.
 3. Натисніть кнопку інформації про команду (ⓘ) і в розділі «Деталі» (Details) виберіть «Додати клавіатурне скорочення» (Add Keyboard Shortcut), після чого натисніть бажану комбінацію клавіш (наприклад, ⌃⌥S).
-4. Фонову роботу процесу застосунку «Команди» (Shortcuts) повинно бути дозволено.
+4. Програмі «Команди» (Shortcuts) повинен бути дозволений доступ до мікрофону після запуску створеної команди.
+5. При потребі можете перейменувати відповідну команду.
 
 
 ### Використання
@@ -46,4 +47,3 @@ A simple macOS shell script to redirect in real-time microphone input to headpho
 
 ### Примітки
 - Важливо не використовувати скрипт, якщо динаміки обрані як пристрій виводу за замовчуванням, щоб уникнути зворотного аудіо зв’язку. Слід використовувати навушники-вкладиші або, в ідеалі, накладні навушники.
-- Скрипт є експериментальною версією і не пройшов тестування.
